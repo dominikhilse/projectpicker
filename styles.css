@@ -461,6 +461,95 @@ details.status-section[open] > summary .section-heading::before {
   }
 }
 
+/* Legal / support leaf pages (Flip privacy & support) */
+.legal-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 3.5rem 2rem 5rem;
+}
+
+.legal-back {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+  text-decoration: none;
+  margin-bottom: 2rem;
+}
+
+.legal-back:hover {
+  color: var(--text);
+}
+
+.legal-page h1.section-heading {
+  margin-bottom: 0.4rem;
+}
+
+.legal-sub {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin: 0 0 0.75rem;
+}
+
+.legal-updated {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 0 0 2.5rem;
+}
+
+.legal-page h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 1.25rem;
+  margin: 2.25rem 0 0.75rem;
+}
+
+.legal-page p,
+.legal-page li {
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.legal-page p {
+  margin: 0 0 1.1rem;
+}
+
+.legal-page ul {
+  margin: 0 0 1.5rem;
+  padding-left: 1.25rem;
+}
+
+.legal-page li {
+  margin-bottom: 0.5rem;
+}
+
+.legal-page a {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.footer-links {
+  margin: 0.6rem 0 0;
+}
+
+.footer-links a {
+  text-decoration: underline;
+  opacity: 0.8;
+}
+
+.footer-links a:hover {
+  opacity: 1;
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #1a1a1c;
