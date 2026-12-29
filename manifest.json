@@ -31,6 +31,16 @@
       "note": "From written brief to first playable within a day, built with Claude Code on the scaffolding of Flip the Number: plain HTML/CSS/JS with no build step, Capacitor for iOS and Cloudflare for the web. The scoring engine was written and tested first, and every colour has its own shape. Still early: colours and icon are placeholders."
     },
     {
+      "id": "mirador-mandarinero",
+      "name": "Mirador Mandarinero",
+      "status": "wip",
+      "type": "web-demo",
+      "url": "https://mirador-mandarinero.artkayenoem.workers.dev/",
+      "thumbnail": "thumbs/mirador-mandarinero.png",
+      "summary": "A chord viewer for Manolo's campo supporting English, German and Spanish formatting.",
+      "note": "This is still rough and for personal use only. If you don't have access check with Dom. If you don't know him you probably don't need access ;)"
+    },
+    {
       "id": "flip",
       "name": "Flip the Number",
       "status": "playable",
