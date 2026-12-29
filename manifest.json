@@ -27,8 +27,8 @@
       "type": "web-demo",
       "url": "https://mindthepattern.artkayenoem.workers.dev/",
       "thumbnail": "thumbs/mindthepattern.png",
-      "summary": "TODO (Dominik): one-line description.",
-      "note": "TODO (Dominik): optional caveat shown in the WIP detail view, or leave empty."
+      "summary": "Two secret codes, one phone. Crack your rival's pattern before they crack yours!",
+      "note": "From written brief to first playable within a day, built with Claude Code on the scaffolding of Flip the Number: plain HTML/CSS/JS with no build step, Capacitor for iOS and Cloudflare for the web. The scoring engine was written and tested first, and every colour has its own shape. Still early: colours and icon are placeholders."
     },
     {
       "id": "flip",
