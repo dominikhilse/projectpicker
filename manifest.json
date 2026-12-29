@@ -21,6 +21,16 @@
       "note": "TODO (Dominik): optional caveat shown in the WIP detail view, or leave empty."
     },
     {
+      "id": "mindthepattern",
+      "name": "Mind the Pattern: Code Duel",
+      "status": "wip",
+      "type": "web-demo",
+      "url": "https://mindthepattern.artkayenoem.workers.dev/",
+      "thumbnail": "thumbs/mindthepattern.png",
+      "summary": "TODO (Dominik): one-line description.",
+      "note": "TODO (Dominik): optional caveat shown in the WIP detail view, or leave empty."
+    },
+    {
       "id": "flip",
       "name": "Flip the Number",
       "status": "playable",
